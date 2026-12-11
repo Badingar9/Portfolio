@@ -62,8 +62,8 @@ export const PROFILE = {
   summary:
     'With a background in Computer Engineering, hands-on IT support and infrastructure internship experience, and a SCADA electrical energy monitoring security testbed project, I am focused on network administration, systems support, and junior cybersecurity internships. I also bring complementary Flutter and Dart application development skills.',
   targetRoles: [
-    'Network Administration Internships',
-    'IT Infrastructure & Systems Administration Internships',
+    'Network Administration job',
+    'IT Infrastructure & Systems Administration Job',
     'Junior Cybersecurity Internships',
   ],
   email: 'badingarpacome@gmail.com',
